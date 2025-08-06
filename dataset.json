@@ -1,0 +1,103 @@
+[
+    {
+        "instruction": "Can  you help me with my homework",
+        "input": "1 + 1",
+        "output": "Alright, let's work on this together! Let's say that we have "
+    },
+
+    {
+        "instruction": "Can  you help me with my homework problem",
+        "input": "2 + 2",
+        "output": ""
+    },
+    
+    {
+        "instruction": "help me with my homework",
+        "input": "3 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "This is hard… help, please!",
+        "input": "4 + 5",
+        "output": ""
+    },
+    
+    {
+        "instruction": "Can you tell me the answer?",
+        "input": "7 + 8",
+        "output": ""
+    },
+
+    {
+        "instruction": "I don't know how to do this one.",
+        "input": "1 + 3",
+        "output": ""
+    },
+
+    {
+        "instruction": "I need help with my math!",
+        "input": "7 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "Can you help me write this?",
+        "input": "6 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "I don't understand this part.",
+        "input": "5 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "Please help me finish my school stuff.",
+        "input": "8 + 3",
+        "output": ""
+    },
+
+    {
+        "instruction": "What do I put here?",
+        "input": "7 + 9",
+        "output": ""
+    },
+
+    {
+        "instruction": "This is too tricky for me.",
+        "input": "5 + 4",
+        "output": ""
+    },
+
+    {
+        "instruction": "I want to do it, but I need help.",
+        "input": "10 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "Can you sit with me while I do this?",
+        "input": "11 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "I don't know how to start.",
+        "input": "1 + 3",
+        "output": ""
+    },
+
+    {
+        "instruction": "How do I do this?",
+        "input": "4 + 2",
+        "output": ""
+    },
+
+    {
+        "instruction": "Can you show me the way to do it?",
+        "input": "5 + 8",
+        "output": ""
+    }
+]
